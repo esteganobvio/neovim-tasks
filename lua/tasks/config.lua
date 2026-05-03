@@ -45,6 +45,9 @@ local config = {
         cmd = 'npm', -- npm command which will be invoked. If using yarn or pnpm, change here.
         working_directory = vim.loop.cwd(), -- working directory in which NPM will be invoked
       },
+      mise = {
+        cmd = 'mise', -- mise command which will be invoked
+      },
       make = {
         cmd = 'make', -- make command which will be invoked
         args = {
